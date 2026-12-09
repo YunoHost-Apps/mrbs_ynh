@@ -21,4 +21,3 @@ $weekstarts = 1;
 $view_week_number = true;
 $show_slot_endtime = true;
 $column_labels_both_ends = true;
-
