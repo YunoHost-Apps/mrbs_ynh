@@ -15,7 +15,7 @@ require "__INSTALL_DIR__/web/config-ynh.inc.php";
    to change the default configuration. Do _NOT_ modify systemdefaults.inc.php
    or areadefaults.inc.php.  */
 
-$mrbs_company = "Your org";
+$mrbs_company = "__ORGANISATION_NAME__";
 $default_name_display_name = true;
 $weekstarts = 1;
 $view_week_number = true;

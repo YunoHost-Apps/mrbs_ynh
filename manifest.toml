@@ -51,6 +51,11 @@ ram.runtime = "50M"
     type = "group"
     default = "admins"
 
+    [install.organisation_name]
+    ask.en = "Select a display name for your organisation"
+    ask.fr = "Choisissez un nom d'affichage pour votre organisation"
+    type = "string"
+
 [resources]
 
     [resources.sources]
