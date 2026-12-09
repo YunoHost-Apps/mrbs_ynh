@@ -19,6 +19,10 @@ Meeting Room Booking System - Book rooms or other resources
 <a href="https://github.com/YunoHost-Apps/mrbs_ynh/issues"><img height="100px" src="https://github.com/YunoHost/yunohost-artwork/raw/refs/heads/main/badges/neopossum-badges/badge_report_an_issue.svg"/></a>
 </div>
 
+
+## Screenshots
+![Screenshot of MRBS](./doc/screenshots/screenshot.png)
+
 ## 📦 Developer info
 
 [![Automatic tests level](https://apps.yunohost.org/badge/cilevel/mrbs)](https://ci-apps.yunohost.org/ci/apps/mrbs/)
