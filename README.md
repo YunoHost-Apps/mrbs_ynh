@@ -8,7 +8,7 @@ It shall NOT be edited by hand.
   MRBS, packaged for YunoHost
 </h1>
 
-Meeting Room Booking System - Book rooms or other resources
+Meeting Room Booking System
 
 [![🌐 Official app website](https://img.shields.io/badge/Official_app_website-darkgreen?style=for-the-badge)](https://mrbs.sourceforge.io)
 [![App Demo](https://img.shields.io/badge/App_Demo-blue?style=for-the-badge)](https://mrbs.sourceforge.io/demo.php)
