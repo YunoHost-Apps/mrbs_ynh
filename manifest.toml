@@ -66,7 +66,6 @@ ram.runtime = "50M"
     [resources.permissions]
     main.url = "/"
 
-
     [resources.apt]
     packages = "postgresql, php8.5-common, php8.5-intl, php8.5-pgsql, php8.5-ldap"
 
