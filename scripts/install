@@ -22,8 +22,6 @@ chmod 600 "$install_dir/web/config.inc.php"
 chown "$app:$app" "$install_dir/web/config.inc.php"
 
 ynh_config_add --template="config-ynh.inc.php" --destination="$install_dir/web/config-ynh.inc.php"
-chmod 400 "$install_dir/web/config-ynh.inc.php"
-chown "$app:$app" "$install_dir/web/config-ynh.inc.php"
 
 #=================================================
 # SYSTEM CONFIGURATION
