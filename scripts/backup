@@ -19,12 +19,6 @@ ynh_backup "/etc/php/$php_version/fpm/pool.d/$app.conf"
 ynh_backup "/etc/nginx/conf.d/$domain.d/$app.conf"
 
 #=================================================
-# BACKUP VARIOUS FILES
-#=================================================
-
-# TODO: Add log files?
-
-#=================================================
 # BACKUP THE DATABASE
 #=================================================
 ynh_print_info "Backing up the postgresql database..."

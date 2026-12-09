@@ -35,15 +35,6 @@ ynh_config_add_phpfpm
 ynh_config_add_nginx
 
 #=================================================
-# INSTALL APP
-#=================================================
-ynh_script_progression "Installing $app..."
-
-pushd $install_dir
-  # some_command --build
-popd
-
-#=================================================
 # CREATE DB TABLES
 #=================================================
 ynh_script_progression "Initializing database..."
