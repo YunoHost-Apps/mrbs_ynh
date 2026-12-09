@@ -46,6 +46,8 @@ ram.runtime = "50M"
     default = "all_users"
 
     [install.init_admin_permission]
+    ask.en = "Select an administrator for the app"
+    ask.fr = "Sélectionnez un administrateur pour l'application"
     type = "group"
     default = "admins"
 
@@ -65,7 +67,6 @@ ram.runtime = "50M"
     
     [resources.permissions]
     main.url = "/"
-    admin = {} # Use all the defaults
 
     [resources.apt]
     packages = "postgresql, php8.5-common, php8.5-intl, php8.5-pgsql, php8.5-ldap"
