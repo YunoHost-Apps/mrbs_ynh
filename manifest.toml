@@ -46,6 +46,8 @@ ram.runtime = "50M"
     default = "all_users"
 
     [install.init_admin_permission]
+    ask.en = "Select an administrator for the app"
+    ask.fr = "Sélectionnez un administrateur pour l'application"
     type = "group"
     default = "admins"
 
