@@ -5,8 +5,8 @@ packaging_format = 2
 id = "mrbs"
 name = "MRBS"
 
-description.en = "Meeting Room Booking System - Book rooms or other resources"
-description.fr = "Système de réservation de salles de réunion : réservez des salles ou autres dispositifs" # Thanks miro5001 :)
+description.en = "Meeting Room Booking System"
+description.fr = "Système de réservation de salles de réunion"
 
 version = "1.12.2~ynh1"
 
@@ -23,10 +23,10 @@ code = "https://github.com/meeting-room-booking-system/mrbs-code"
 yunohost = '>= 12.1.40'
 helpers_version = "2.1"
 architectures = "all"
-multi_instance = "true"
+multi_instance = true
 
-ldap = "true"
-sso = "true"
+ldap = true
+sso = true
 
 disk = "50M"
 ram.build = "50M"
@@ -69,7 +69,7 @@ ram.runtime = "50M"
     admin = {} # Use all the defaults
 
     [resources.apt]
-    packages = "php8.5-common, php8.5-intl, php8.5-pgsql, php8.5-ldap, postgresql"
+    packages = "postgresql, php8.5-common, php8.5-intl, php8.5-pgsql, php8.5-ldap"
 
     [resources.database]
     type = "postgresql"
