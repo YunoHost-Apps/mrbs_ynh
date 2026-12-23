@@ -8,7 +8,7 @@ name = "MRBS"
 description.en = "Meeting Room Booking System"
 description.fr = "Système de réservation de salles de réunion"
 
-version = "1.13.2~ynh1"
+version = "1.14.0~ynh1"
 
 maintainers = ["felurx"]
 
@@ -56,8 +56,8 @@ ram.runtime = "50M"
     [resources.sources]
 
         [resources.sources.main]
-        url = "https://github.com/meeting-room-booking-system/mrbs-code/archive/refs/tags/v1.13.2.tar.gz"
-        sha256 = "c1a96336dff3498f3f04b4d8a951a0cadb74d9e1c38277fcdd6445563f25caa8"
+        url = "https://github.com/meeting-room-booking-system/mrbs-code/archive/refs/tags/v1.14.0.tar.gz"
+        sha256 = "5ad194fde4eda1431a9b083548a7efa3f45a0bd663da731bfba78abd3e1852ec"
         autoupdate.strategy = "latest_github_release"
 
     [resources.system_user]
